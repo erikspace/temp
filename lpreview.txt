@@ -1,3 +1,10 @@
 LP review -
 
-(placeholder)
+7 open issues
+High severity Preserve existing pane indices when adding the log pane · New
+Medium severity Add fifth-pane controls to the configuration dialog · New
+Medium severity Read only newly appended log data · New
+Medium severity Preserve reader position when auto-scroll is disabled · New
+Medium severity Refresh the console from the active logger's path · New
+Medium severity Handle log panes safely during preference exchange · New
+Medium severity Extend pane command routing to include the fifth pane · New
