@@ -9,3 +9,19 @@ Medium severity Free message copy when PostMessage fails · New
 Medium severity Raise edit-control limit to support log trimming · New
 Medium severity Preserve selection and viewport when auto-scroll is off · New
 Medium severity Use a stable console pane type for creation and persistence · New
+
+
+
+
+11 open issues
+High severity Restore Angstrom factors in stress-thickness units · New
+High severity Restore micro, scale, and degree symbols in unit labels · New
+High severity Resize the pane array before loading legacy pane counts · New
+High severity Rebuild live panes and menu bindings after runtime migration · New
+High severity Keep migrated pane ordering aligned with the output-pane index · New
+Medium severity Move the FTP connection checkbox to the FTP pane · New
+Medium severity Forward keyboard focus to the visible log edit control · New
+Medium severity Adjust selection and viewport offsets after trimming log text · New
+Medium severity Preserve selection and viewport when auto-scroll is off
+Medium severity Restore unit symbols and prefixes in measurement labels
+Medium severity Extend pane command and update ranges through pane five
