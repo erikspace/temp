@@ -1,7 +1,11 @@
 LP review -
 
-2 open issues
-High severity Preserve existing pane indices when adding the log pane · New
-Medium severity Handle log panes safely during preference exchange · New
-
-(4 issues eliminated by switching to memory-only logging, 1 was only a comment now changed)
+prior round fixed, fresh PR with memory-only logging yields 8 issues
+High severity Prevent listener use-after-free during callbacks · New
+High severity Preserve legacy pane settings during upgrade · New
+Medium severity Extend pane command and update ranges through pane five · New
+Medium severity Restore unit symbols and prefixes in measurement labels · New
+Medium severity Free message copy when PostMessage fails · New
+Medium severity Raise edit-control limit to support log trimming · New
+Medium severity Preserve selection and viewport when auto-scroll is off · New
+Medium severity Use a stable console pane type for creation and persistence · New
